@@ -1,0 +1,28 @@
+{
+  "gameDataArray": [
+    {
+      "username": "test_user",
+      "date": "2026-05-03T13:45:00Z",
+      "level": "Easy",
+      "pieces": 4,
+      "time": "00:09",
+      "timeTaken": 9,
+      "tries": 0,
+      "mouseSpeed": 698,
+      "path": 4798,
+      "rating": "Excellent"
+    },
+    {
+      "username": "test_user",
+      "date": "2026-05-03T13:46:00Z",
+      "level": "Medium",
+      "pieces": 9,
+      "time": "00:17",
+      "timeTaken": 17,
+      "tries": 1,
+      "mouseSpeed": 502,
+      "path": 5870,
+      "rating": "Excellent"
+    }
+  ]
+}

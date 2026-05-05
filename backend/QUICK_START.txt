@@ -1,0 +1,75 @@
+╔═══════════════════════════════════════════════════════════════╗
+║           🎮 PUZZLE DATA UPLOAD QUICK REFERENCE              ║
+╚═══════════════════════════════════════════════════════════════╝
+
+📍 LOCATION: backend folder
+
+🚀 QUICK START:
+─────────────
+  1. Open: backend/run-upload.bat
+  2. Double-click to execute
+  3. Done! ✅
+
+📊 WHAT GETS UPLOADED:
+──────────────────────
+  • 2 puzzle game records
+  • Your game history from May 3
+  • Database: test
+  • Collection: puzzle_data
+
+📋 YOUR DATA:
+──────────────────────────────────────────────────
+  Record 1: May 3, 1:45 PM | Easy | 4 pieces | 00:09
+  Record 2: May 3, 1:46 PM | Medium | 9 pieces | 00:17
+
+🔍 VERIFY UPLOAD:
+──────────────────
+  1. Go to https://cloud.mongodb.com
+  2. Click Cluster0
+  3. Browse Collections
+  4. Select database: test
+  5. Find collection: puzzle_data
+  6. Verify 2 records visible
+
+📁 ALL FILES READY:
+──────────────────
+  ✅ .env (MONGO_URI updated)
+  ✅ server.js (puzzle_data endpoints)
+  ✅ upload-puzzle-to-test-db.js (upload script)
+  ✅ run-upload.bat (launcher)
+  ✅ PUZZLE_DATA_README.md (full docs)
+
+🔌 BACKEND ENDPOINTS:
+─────────────────────
+  POST   /api/puzzle-game-data              Save single
+  POST   /api/puzzle-game-data/bulk         Bulk upload
+  GET    /api/puzzle-game-history           Get history
+  GET    /api/puzzle-game-stats             Get stats
+
+💾 DATABASE SCHEMA:
+────────────────────
+  _id: ObjectId
+  username: String
+  date: Date
+  level: String (Easy/Medium/Hard)
+  pieces: Number
+  time: String (00:09)
+  timeTaken: Number
+  tries: Number
+  mouseSpeed: Number
+  path: Number
+  rating: String (Excellent)
+  gameType: String (puzzle_game)
+
+✨ ENVIRONMENT:
+────────────────
+  MONGO_URI: mongodb+srv://...cluster0.../test
+  Database: test
+  Collection: puzzle_data
+  Port: 5000
+
+🎯 STATUS: ✅ READY TO UPLOAD
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Run: backend/run-upload.bat
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
